@@ -3,7 +3,7 @@
 import streamlit as st
 # st.set_page_config(page_title="Mera page",page_icon=":heart:",layout="centered")
 st.set_page_config(page_title="Mera page",page_icon="🐈‍⬛",layout="wide")
-st.title("My First Streamlit App")
+st.title("Aapna code dekho mere kyo dekh rahe ho")
 # st.header("This is a header")
 # st.subheader("This is a subheader")
 # st.text("This is a text")
