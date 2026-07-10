@@ -18,10 +18,10 @@ st.title("Aapna code dekho mere kyo dekh rahe ho")
 #     st.write("hurrey")
 # st.file_uploader("Upload a file")
 
-# st.video("vid.mp4")
+st.video("vid.mp4")
 
-# st.audio("aud.mp3")
-# st.image("image.png",width=300,caption="This is a cat")
+st.audio("aud.mp3")
+st.image("image.png",width=300,caption="This is a cat")
 
 #Lets make a reg form
 
